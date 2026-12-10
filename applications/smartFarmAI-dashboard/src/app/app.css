@@ -89,7 +89,7 @@
 .page-content {
 	flex: 1;
 	min-width: 0;
-	padding: 40px clamp(24px, 5vw, 72px);
+	padding: 25px clamp(24px, 2vw, 72px);
 }
 
 @media (max-width: 700px) {
